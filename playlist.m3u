@@ -1,0 +1,13 @@
+#EXTM3U
+
+# AZ
+#EXTINF:-1 group-title="AZ",Azerbaijan Playlist
+https://iptv-org.github.io/iptv/countries/az.m3u
+
+# RU
+#EXTINF:-1 group-title="RU",Russia Playlist
+https://iptv-org.github.io/iptv/countries/ru.m3u
+
+# TR
+#EXTINF:-1 group-title="TR",Turkey Playlist
+https://iptv-org.github.io/iptv/countries/tr.m3u
