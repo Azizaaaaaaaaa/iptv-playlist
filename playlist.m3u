@@ -1,11 +1,10 @@
 #EXTM3U
 
-# AZ
-#EXTINF:-1
+#EXTINF:-1,AZ Channels
 https://iptv-org.github.io/iptv/countries/az.m3u
-# RU
-#EXTINF:-1
+
+#EXTINF:-1,RU Channels
 https://iptv-org.github.io/iptv/countries/ru.m3u
-# TR
-#EXTINF:-1
+
+#EXTINF:-1,TR Channels
 https://iptv-org.github.io/iptv/countries/tr.m3u
